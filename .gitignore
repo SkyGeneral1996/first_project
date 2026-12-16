@@ -1,0 +1,24 @@
+# Virtual environments
+env/
+venv/
+*.env
+*.pyenv
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Editor settings
+.idea/
+.vscode/
+*.iml
+
+# Logs and temporary files
+*.log
+*.bak
+*.swp
+tmp_data.txt
+
+# System files
+Thumbs.db
+.DS_Store
